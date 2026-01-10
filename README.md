@@ -16,10 +16,10 @@
 
 <p> I’m currently working on: </p>
 <ul>
-    <li> Strengthening my **C & Python** foundations  
-    <li> Learning **CSS** & **Javascript**
-    <li> Building **portfolio-ready projects**  
-    <li> Preparing for **software engineering & AI internships**
+    <li> Strengthening my <b>C & Python** foundations</b>
+    <li> Learning <b>CSS</b> & <b>Javascript</b>
+    <li> Building <b>portfolio-ready projects</b>  
+    <li> Preparing for <b>software engineering & AI internships</b>
 </ul>
 
 <br>
@@ -50,7 +50,7 @@
 <br>
 
 <p align="center">
-  <img src="assets/lights.gif" width="100%" height="200" >
+  <img src="assets/lights.gif" width="100%" height="300" >
 </p>
 
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" height="1" />
