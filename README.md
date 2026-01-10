@@ -1,10 +1,4 @@
 <p align="center">
-  <img src="assets/lights.gif" width="100%" height="300">
-</p>
-<p align="center">
-  <img src="assets/retro_waves.gif" width="100%" height="300">
-</p>
-<p align="center">
   <img src="assets/galaxy.gif" width="100%" height="300">
 </p>
 
@@ -12,21 +6,21 @@
   <i>· Building my future one repo at a time · Future tech girl ·</i>
 </p>
 
-
-
 <h2 align='center'> ☆ About Me </h2>
 
 <br>
 
 <p> CURRENTLY : B1 Student at Efrei Paris</p>
 
-I'm a Software Engineering  who loves building complex things that actually *work*
+<p> I'm a Software Engineering  who loves building complex things that actually <i>work</i> </p>
 
-I’m currently working on:
-- Strengthening my **C & Python** foundations  
-- Learning **CSS** & **Javascript**
-- Building **portfolio-ready projects**  
-- Preparing for **software engineering & AI internships**
+<p> I’m currently working on: </p>
+<ul>
+    <li> Strengthening my **C & Python** foundations  
+    <li> Learning **CSS** & **Javascript**
+    <li> Building **portfolio-ready projects**  
+    <li> Preparing for **software engineering & AI internships**
+</ul>
 
 <br>
 
@@ -40,19 +34,23 @@ I’m currently working on:
 
 <h3 align='center'> 💫 My goal </h3>
 
-To become a **high-level software engineer** building  
-**intelligent, powerful, AI-driven products, and beautiful technology**.
+<p> To become a <b> high-level software engineer </b> building <b> intelligent powerful, AI-driven products, and beautiful technology </b>.
 
-I’m looking for:
-- Internships in **software engineering**
-- Projects involving **AI, data, or systems**
-- Teams that value **rigor, creativity, and clean code**
+<p> I’m looking for: </p>
+<ul>
+    <li> Internships in <b>software engineering</b>
+    <li> Projects involving <b>AI, data, or systems</b>
+    <li> Teams that value <b>rigor, creativity, and clean code</b>
+</ul>
 
 <br>
 
 ---------
+
+<br>
+
 <p align="center">
-  <img src="assets/cat.gif" width="100%" >
+  <img src="assets/lights.gif" width="100%" height="200" >
 </p>
 
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" height="1" />
