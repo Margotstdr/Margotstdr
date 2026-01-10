@@ -14,3 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<a href="https://roadmap.sh"><img src="https://roadmap.sh/card/tall/69615d7eea1500d727a15e59?variant=dark&roadmaps=frontend%2Cbackend" alt="roadmap.sh"/></a>
+[![roadmap.sh](https://roadmap.sh/card/tall/69615d7eea1500d727a15e59?variant=dark&roadmaps=frontend%2Cbackend)](https://roadmap.sh)
