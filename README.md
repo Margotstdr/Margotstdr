@@ -16,7 +16,7 @@
 
 <p> I’m currently working on: </p>
 <ul>
-    <li> Strengthening my <b>C & Python** foundations</b>
+    <li> Strengthening my <b>C</b> & <b>Python</b> foundations
     <li> Learning <b>CSS</b> & <b>Javascript</b>
     <li> Building <b>portfolio-ready projects</b>  
     <li> Preparing for <b>software engineering & AI internships</b>
@@ -24,7 +24,7 @@
 
 <br>
 
-<h3 align='center'> 🖤 Tech stack </h3>
+<h3 align='center'> 💜 Tech stack </h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,c,git,github,vscode,notion" />
