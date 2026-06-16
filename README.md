@@ -10,16 +10,16 @@
 
 <br>
 
-<p> CURRENTLY : B1 Student at Efrei Paris</p>
+<p> CURRENTLY : B2 Student at Efrei Paris</p>
 
-<p> I'm a Software Engineering  who loves building complex things that actually <i>work</i> </p>
+<p> I'm a Software Engineering Student who loves building complex things that actually <i>work</i> </p>
 
 <p> I’m currently working on: </p>
 <ul>
-    <li> Strengthening my <b>C</b> & <b>Python</b> foundations
-    <li> Learning <b>CSS</b> & <b>Javascript</b>
-    <li> Building <b>portfolio-ready projects</b>  
-    <li> Preparing for <b>software engineering & AI internships</b>
+    <li> Strengthening my <b>C</b> & <b>Python</b> foundations</li>
+    <li>Building a <b>fullstack e-commerce platform</b> with Next.js, NestJS & PostgreSQL</li>
+    <li> Learning <b>TypeScript</b> in a real-world project</b></li>
+    <li> Preparing for <b>software engineering & AI internships</b></li>
 </ul>
 
 <br>
@@ -27,7 +27,7 @@
 <h3 align='center'> 💜 Tech stack </h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,git,github,vscode,notion" />
+  <img src="https://skillicons.dev/icons?i=python,c,typescript,nextjs,nodejs,postgresql,git,github" />
 </p>
 
 <br>
