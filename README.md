@@ -27,7 +27,7 @@
 <h3 align='center'> 💜 Tech stack </h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,typescript,nextjs,nodejs,postgresql,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,c,java,linux,typescript,nextjs,nodejs,postgresql,git" />
 </p>
 
 <br>
